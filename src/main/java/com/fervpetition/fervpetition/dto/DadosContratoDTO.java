@@ -20,7 +20,7 @@ public class DadosContratoDTO {
     private BigDecimal salario;
 
     @NotNull
-    private Integer cargaHorariaMensal;
+    private Integer cargaHorarioMensal;
 
 
     private String jornadaTrabalho;
@@ -29,13 +29,13 @@ public class DadosContratoDTO {
     private String escalaTrabalho;
 
 
- /// Métodos Getter e Setters   
+ /// Métodos Getters e Setters   
 
-    public LocalDate getDataAdmissão(){
+    public LocalDate getDataAdmissao(){
         return dataAdmissao;
     }
 
-    public void setDataAdmissão(LocalDate dataAdmissao){
+    public void setDataAdmissao(LocalDate dataAdmissao){
         this.dataAdmissao = dataAdmissao;
 
     }
@@ -57,11 +57,11 @@ public class DadosContratoDTO {
     }
 
     public Integer getCargaHorarioMensal(){
-        return cargaHorariaMensal;
+        return cargaHorarioMensal;
     }
 
     public void setCargaHorarioMensal(Integer cargaHorarioMensal){
-        this.cargaHorariaMensal = cargaHorarioMensal;
+        this.cargaHorarioMensal = cargaHorarioMensal;
     }
 
     public String getJornadaTrabalho(){

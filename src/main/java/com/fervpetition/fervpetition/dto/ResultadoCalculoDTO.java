@@ -13,6 +13,8 @@ public class ResultadoCalculoDTO {
     private BigDecimal umTercoFeriasVenciadas;
     private BigDecimal totalVerbas;
 
+/// Métodos Getters e Setters
+
     public BigDecimal getAvisoPrevio(){
         return avisoPrevio;
     }
